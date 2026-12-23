@@ -1,0 +1,30 @@
+# Environment variables
+.env
+.env.*
+
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Gradio
+gradio_cached_examples/
+
+# OS
+.DS_Store
+Thumbs.db
